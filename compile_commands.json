@@ -1,0 +1,7 @@
+[
+  {
+    "directory": "/proc/self/cwd",
+    "command": "clang -DCR_CLANG_TIDY_EXTRAARG_APPLIED=1 -c probe.c",
+    "file": "probe.c"
+  }
+]
